@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>企业级 RAG 与 Agent 项目实战 | 小旺的免费 AI 学习社群</title>
+<meta name="description" content="小旺的免费 AI 学习社群：通过企业级知识中台项目学习 Native RAG、GraphRAG、Nano Brain、LangGraph 与 Docker 部署。体验模拟问答，查看六周路线，微信扫码交流。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://xiaowang018.github.io/companybrain-showcase/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="小旺的免费 AI 学习社群">
+<meta property="og:title" content="企业级 RAG 与 Agent 项目实战 | 小旺的免费 AI 学习社群">
+<meta property="og:description" content="小旺的免费 AI 学习社群：通过企业级知识中台项目学习 Native RAG、GraphRAG、Nano Brain、LangGraph 与 Docker 部署。体验模拟问答，查看六周路线，微信扫码交流。">
+<meta property="og:url" content="https://xiaowang018.github.io/companybrain-showcase/">
+<meta property="og:image" content="https://xiaowang018.github.io/companybrain-showcase/assets/share-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="企业级知识中台实战与六周学习路线">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="企业级 RAG 与 Agent 项目实战 | 小旺的免费 AI 学习社群">
+<meta name="twitter:description" content="小旺的免费 AI 学习社群：通过企业级知识中台项目学习 Native RAG、GraphRAG、Nano Brain、LangGraph 与 Docker 部署。体验模拟问答，查看六周路线，微信扫码交流。">
+<meta name="twitter:image" content="https://xiaowang018.github.io/companybrain-showcase/assets/share-card.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "企业级 RAG 与 Agent 项目实战 | 小旺的免费 AI 学习社群", "description": "小旺的免费 AI 学习社群：通过企业级知识中台项目学习 Native RAG、GraphRAG、Nano Brain、LangGraph 与 Docker 部署。体验模拟问答，查看六周路线，微信扫码交流。", "url": "https://xiaowang018.github.io/companybrain-showcase/", "inLanguage": "zh-CN", "image": "https://xiaowang018.github.io/companybrain-showcase/assets/share-card.png", "publisher": {"@type": "Person", "name": "小旺"}}</script>
+<style>
+:root{--paper:#f5f5ef;--ink:#192d32;--muted:#526469;--line:#d5ded7;--lime:#dcf78b;--teal:#176657;--white:#fff;--radius:22px;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;line-height:1.7}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit}a{color:inherit;text-underline-offset:5px}button,a,summary{touch-action:manipulation}button:focus-visible,a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #126fba;outline-offset:5px}button{cursor:pointer}button:disabled{cursor:default}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.25}h2{font-size:clamp(28px,4vw,42px);letter-spacing:-1.5px}h3{font-size:21px}.wrap{width:min(1160px,calc(100% - 64px));margin:auto}.skip{position:fixed;top:-80px;left:20px;z-index:20;background:var(--lime);padding:12px}.skip:focus{top:10px}.topbar{position:sticky;top:0;z-index:10;background:rgba(245,245,239,.97);border-bottom:1px solid var(--line)}.nav{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-size:20px;font-weight:800;letter-spacing:-.7px}.mark{display:grid;place-items:center;background:var(--ink);color:var(--lime);width:34px;height:34px;border-radius:10px;font:700 19px var(--mono)}nav{display:flex;align-items:center;gap:28px;font-size:14px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}.nav-github{border:1px solid var(--ink);border-radius:30px;padding:8px 17px}.hero{padding:82px 0 62px;display:grid;grid-template-columns:1.06fr 1fr;gap:65px;align-items:center}.eyebrow{font:600 12px var(--mono);letter-spacing:2px;text-transform:uppercase;color:var(--teal);margin-bottom:22px}.eyebrow::before{content:"";display:inline-block;width:7px;height:7px;background:var(--teal);border-radius:50%;margin-right:10px}h1{font-size:clamp(42px,5.2vw,66px);letter-spacing:-2.5px;line-height:1.15}h1 span{display:block;color:var(--teal)}.intro{color:var(--muted);font-size:17px;margin-top:25px;max-width:480px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:20px;padding:13px 22px;border-radius:9px;border:1px solid var(--ink);font-weight:600;text-decoration:none;min-height:48px}.primary{background:var(--ink);color:var(--white)}.secondary{background:transparent}.btn:hover{background:var(--teal);color:white;border-color:var(--teal)}.hero-note{margin-top:19px;font-size:12px;color:var(--muted)}.knowledge-map{border-radius:28px;background:var(--ink);color:white;padding:28px;box-shadow:0 20px 45px #19352c12;position:relative}.map-top{display:flex;justify-content:space-between;align-items:center;color:#c2d3ce;font:11px var(--mono);letter-spacing:1px}.map-top span:last-child{color:var(--lime)}.map-question{text-align:center;padding:28px 8px 22px;font-size:20px;font-weight:600}.map-stem{height:23px;width:1px;background:#6a8d83;margin:auto}.map-engines{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;border-top:1px solid #6a8d83;padding-top:18px}.map-engine{background:#294147;border:1px solid #55736c;border-radius:12px;text-align:center;padding:20px 4px}.map-engine strong{display:block;font-size:14px}.map-engine span{font-size:11px;color:#bdcfc9;display:block;margin-top:7px}.map-engine:nth-child(2){background:var(--lime);color:var(--ink);border-color:var(--lime)}.map-engine:nth-child(2) span{color:#45553b}.map-answer{border:1px solid #6a8d83;border-radius:12px;display:flex;align-items:center;justify-content:space-between;padding:16px 18px;margin-top:18px;font-size:14px}.map-answer b{color:var(--lime);font-size:19px}.map-caption{color:#b5c8c0;font-size:11px;margin-top:17px}.facts{display:grid;grid-template-columns:repeat(4,1fr);padding:25px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);gap:20px}.fact{padding-left:24px;border-left:1px solid var(--line)}.fact:first-child{border:0;padding-left:0}.fact strong{font:600 29px var(--mono)}.fact span{display:block;color:var(--muted);font-size:13px;margin-top:3px}section{padding:77px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:30px}.section-head p{max-width:430px;color:var(--muted);font-size:14px}.section-kicker{font:12px var(--mono);letter-spacing:2px;color:var(--teal);margin-bottom:12px}.engine-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}.engine-tab{padding:18px 22px;border:1px solid var(--line);border-radius:12px;background:transparent;text-align:left;color:var(--ink);transition:background .15s}.engine-tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:white}.engine-tab strong{display:block;font-size:18px}.engine-tab span{display:block;font-size:12px;margin-top:5px;opacity:.8}.engine-tab:hover{border-color:var(--teal)}.engine-panel{display:grid;grid-template-columns:.85fr 1.2fr;background:white;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}.engine-copy{padding:34px;border-right:1px solid var(--line)}.engine-copy h3{font-size:28px}.engine-copy>p{color:var(--muted);font-size:14px;margin-top:16px}.pipeline{display:flex;gap:6px;flex-wrap:wrap;margin:24px 0}.pipeline span{font-size:12px;background:#edf2e9;padding:6px 10px;border-radius:6px}.engine-fit{border-top:1px solid var(--line);padding-top:18px;font-size:13px}.engine-fit strong{display:block;margin-bottom:5px}.demo{padding:30px;background:#fbfcf8}.simulation{display:inline-block;font-size:11px;padding:4px 9px;border:1px solid #a2b4a6;border-radius:5px;color:#445d4d}.demo-help{font-size:12px;color:var(--muted);margin:10px 0 18px}.question-list{display:flex;flex-wrap:wrap;gap:8px}.question{border:1px solid var(--line);border-radius:8px;background:white;padding:10px 12px;color:var(--ink);font-size:13px;text-align:left;min-height:44px}.question[aria-pressed="true"]{background:#e9f3d9;border-color:#779b45}.answer-box{margin-top:20px;border-left:3px solid var(--teal);padding:2px 0 2px 18px}.answer-label{font:11px var(--mono);letter-spacing:1px;color:var(--teal);margin-bottom:8px}.answer-text{font-size:14px}.evidence{margin-top:18px;border:1px solid var(--line);border-radius:9px;background:white}.evidence summary{padding:12px 14px;font-size:13px;font-weight:600;cursor:pointer}.evidence-body{border-top:1px solid var(--line);padding:14px;font-size:13px;color:var(--muted)}.evidence-body p+p{margin-top:9px}.evidence-body a{color:var(--teal)}[hidden]{display:none!important}.architecture-section{background:#e9eee5;border-block:1px solid var(--line)}.architecture{display:grid;grid-template-columns:1fr 2.4fr;gap:20px}.arch-context{background:var(--ink);color:white;border-radius:18px;padding:28px;display:flex;flex-direction:column;justify-content:space-between}.arch-context h3{font-size:25px}.arch-context p{color:#bcd0c7;font-size:13px;margin-top:16px}.arch-context .tech{font:11px/1.9 var(--mono);margin-top:30px;color:var(--lime)}.arch-flow{display:grid;gap:9px}.arch-row{display:grid;grid-template-columns:110px 1fr;gap:16px;border:1px solid #cbd6c7;border-radius:10px;background:#f8faf5;padding:15px 19px;align-items:center}.arch-row strong{font-size:13px}.arch-row span{font-size:13px;color:var(--muted)}.arch-row small{display:block;font-size:11px;margin-top:4px}.arch-row.engines{background:#d9edb6}.arch-note{color:var(--muted);font-size:12px;margin-top:20px}.roadmap{display:grid;grid-template-columns:.8fr 1.6fr;gap:35px}.preflight{padding:28px;background:var(--lime);border-radius:18px;height:fit-content}.preflight .week{font:12px var(--mono);letter-spacing:1px}.preflight h3{font-size:27px;margin-top:12px}.preflight p{font-size:14px;margin:17px 0}.preflight a{font-size:14px;font-weight:600}.schedule details{border-bottom:1px solid var(--line)}.schedule details:first-child{border-top:1px solid var(--line)}.schedule summary{display:flex;align-items:center;gap:20px;padding:21px 0;cursor:pointer;list-style:none}.schedule summary::-webkit-details-marker{display:none}.schedule .week{font:12px var(--mono);color:var(--teal);flex:0 0 58px}.schedule summary strong{font-size:16px;font-weight:600}.schedule summary::after{content:"+";margin-left:auto;font-size:23px;font-weight:400}.schedule details[open] summary::after{content:"−"}.week-content{padding:0 28px 20px 78px;font-size:14px;color:var(--muted)}.week-content p{margin-bottom:9px}.week-content a{color:var(--teal)}.resources{padding-top:0}.resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.resource-card{display:block;border:1px solid var(--line);border-radius:14px;background:white;padding:24px;text-decoration:none}.resource-card:hover{border-color:var(--teal);background:#eef4e7}.resource-card h3{font-size:18px;display:flex;justify-content:space-between}.resource-card h3::after{content:"↗";font-weight:400}.resource-card p{font-size:13px;color:var(--muted);margin-top:13px}.closing{background:var(--ink);color:white;border-radius:22px;padding:38px 42px;display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:28px}.closing h3{font-size:25px}.closing p{color:#bdd0c7;font-size:13px;margin-top:10px}.closing .btn{background:var(--lime);color:var(--ink);border-color:var(--lime);white-space:nowrap}.footer{border-top:1px solid var(--line);padding:26px 0;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted)}.footer p{max-width:650px}.footer a{white-space:nowrap}noscript p{margin:24px auto;padding:20px;border:1px solid var(--teal);max-width:1000px;background:#edf3e5}
+@media(min-width:1600px){.hero{padding-top:100px;padding-bottom:80px}}
+@media(max-width:900px){.wrap{width:calc(100% - 40px)}.hero{gap:30px;padding-top:55px}h1{font-size:44px}.knowledge-map{padding:20px}.map-engine strong{font-size:12px}.engine-panel{grid-template-columns:1fr 1.2fr}.engine-copy,.demo{padding:24px}.architecture{grid-template-columns:1fr 2fr}.roadmap{gap:24px}.section-head p{max-width:330px}nav{gap:17px}}
+@media(max-width:680px){html{scroll-padding-top:124px}.wrap{width:calc(100% - 32px)}.nav{padding:14px 0;flex-wrap:wrap;gap:12px;min-height:100px}.brand{font-size:18px}nav{width:100%;justify-content:space-between;gap:10px;font-size:12px}.nav-github{padding:4px 12px}.hero{grid-template-columns:1fr;padding:42px 0 35px;gap:35px}h1{font-size:46px}.intro{font-size:15px}.eyebrow{font-size:10px}.knowledge-map{padding:24px}.facts{grid-template-columns:repeat(2,1fr);gap:22px}.fact:nth-child(3){border:0;padding-left:0}.fact strong{font-size:25px}section{padding:52px 0}.section-head{display:block;margin-bottom:24px}.section-head p{margin-top:18px;max-width:none}.engine-tabs{gap:6px}.engine-tab{padding:13px 10px}.engine-tab strong{font-size:13px}.engine-tab span{font-size:10px}.engine-panel{grid-template-columns:1fr}.engine-copy{border-right:0;border-bottom:1px solid var(--line)}.engine-copy h3{font-size:25px}.pipeline{margin:17px 0}.architecture{grid-template-columns:1fr}.arch-context .tech{margin-top:17px}.arch-row{grid-template-columns:85px 1fr;padding:14px 12px;gap:10px}.roadmap{grid-template-columns:1fr}.schedule summary{gap:12px}.schedule .week{flex-basis:54px;font-size:11px}.schedule summary strong{font-size:14px}.week-content{padding-left:66px}.resource-grid{grid-template-columns:1fr}.closing{display:block;padding:28px}.closing .btn{margin-top:22px}.footer{flex-direction:column}.resource-card{padding:22px}.map-engine{padding:17px 3px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{.topbar{position:static}nav,.actions,.question-list{display:none}.hero,.engine-panel,.architecture,.roadmap{display:block}.knowledge-map,.arch-context,.closing{background:white;color:var(--ink);border:1px solid var(--line)}section{padding:25px 0}.wrap{width:100%}.engine-copy{border:0}.schedule details .week-content{display:block}.resource-grid{grid-template-columns:repeat(3,1fr)}.footer{font-size:10px}}
+
+.community{display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,270px);gap:32px;align-items:center;padding:clamp(24px,5vw,56px);border-radius:24px;background:#eaf0df;border:1px solid var(--line);margin-bottom:40px}.community p{margin:14px 0;color:var(--ink)}.community ol{padding-inline-start:22px;margin:16px 0}.community figure{margin:0;text-align:center}.community img{display:block;width:100%;max-width:260px;height:auto;margin:auto;background:white;border-radius:14px}.community figcaption{margin-top:10px;font-size:13px}.community small{display:block;margin-top:12px;color:var(--muted)}nav{flex-wrap:wrap}@media(max-width:620px){.community{grid-template-columns:1fr}.community figure{justify-self:center;width:min(100%,240px)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="topbar"><div class="wrap nav"><a class="brand" href="#" aria-label="CompanyBrain 返回顶部"><span class="mark" aria-hidden="true">C</span>CompanyBrain</a><nav aria-label="主导航"><a href="#engines">三条 RAG</a><a href="#architecture">架构</a><a href="#roadmap">学习路线</a><a href="#community">免费 AI 社群</a><a class="nav-github" href="https://github.com/xiaowang018/companybrain-learning" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开 GitHub 学习仓库">资料仓库 ↗</a></nav></div></header>
+<main id="main">
+<div class="wrap">
+<div class="hero">
+<div><p class="eyebrow">Company knowledge, connected.</p><h1>让企业知识<br><span>有据可循。</span></h1><p class="intro">从一份文档，到一条关系，再到可审核的事实。沿三条 RAG 链路，学习把知识、Agent 与平台工程连接起来。</p><div class="actions"><a class="btn primary" href="#engines">体验三条链路 <span aria-hidden="true">↘</span></a><a class="btn secondary" href="#community">了解免费 AI 社群 <span aria-hidden="true">→</span></a></div><p class="hero-note">小旺的免费 AI 学习社群 · 原创学习导览</p></div>
+<div class="knowledge-map" role="img" aria-label="知识流转示意。业务问题经 Native RAG 文档块、GraphRAG 实体关系、Nano Brain 审核事实形成候选证据，经统一精排与 Agent 组织回答。"><div class="map-top"><span>KNOWLEDGE FLOW</span><span>学习架构示意</span></div><div class="map-question">“知识，如何成为答案？”</div><div class="map-stem"></div><div class="map-engines"><div class="map-engine"><strong>Native RAG</strong><span>文档 → 块</span></div><div class="map-engine"><strong>GraphRAG</strong><span>实体 → 关系</span></div><div class="map-engine"><strong>Nano Brain</strong><span>页链 → 事实</span></div></div><div class="map-stem"></div><div class="map-answer"><span>候选证据 → 统一精排 → Agent</span><b aria-hidden="true">↗</b></div><p class="map-caption">身份与权限贯穿请求，引用连接回答与来源。</p></div>
+</div>
+<div class="facts" aria-label="学习计划概览"><div class="fact"><strong>03</strong><span>互补的知识检索链路</span></div><div class="fact"><strong>04</strong><span>讲原始课件与配套资料</span></div><div class="fact"><strong>06 周</strong><span>正课 · 30 次学习任务</span></div><div class="fact"><strong>45 h</strong><span>正课建议投入 · 前置另计</span></div></div>
+<section id="engines" aria-labelledby="engines-title"><div class="section-head"><div><p class="section-kicker">RETRIEVAL LAB</p><h2 id="engines-title">同是知识，路径各有侧重。</h2></div><p>切换引擎，选择一个固定问题，再展开证据。观察知识产物与回答依据如何关联。</p></div>
+<div class="engine-tabs" role="tablist" aria-label="选择 RAG 链路"><button class="engine-tab" id="tab-native" role="tab" aria-selected="true" aria-controls="engine-panel" tabindex="0" data-engine="native"><strong>Native RAG</strong><span>从文档片段出发</span></button><button class="engine-tab" id="tab-graph" role="tab" aria-selected="false" aria-controls="engine-panel" tabindex="-1" data-engine="graph"><strong>GraphRAG</strong><span>沿实体关系展开</span></button><button class="engine-tab" id="tab-nano" role="tab" aria-selected="false" aria-controls="engine-panel" tabindex="-1" data-engine="nano"><strong>Nano Brain</strong><span>让知识持续可治理</span></button></div>
+<div class="engine-panel" id="engine-panel" role="tabpanel" aria-labelledby="tab-native" tabindex="0"><div class="engine-copy"><p class="section-kicker" id="engine-tag">DOCUMENT RETRIEVAL</p><h3 id="engine-title">把文档变成可引用的片段</h3><p id="engine-description">文档经过解析、切块与向量化。关键词、字面和向量三路召回通过 RRF 融合，兼顾精确编号与自然语言表达。</p><div class="pipeline" id="pipeline" aria-label="加工链路"><span>解析 / 切块</span><span>三路召回</span><span>RRF 融合</span></div><div class="engine-fit"><strong>适合从这里开始</strong><span id="engine-fit">制度原文、操作手册、产品编号。先建立文档检索基线，再用证据检查回答。</span></div></div>
+<div class="demo"><span class="simulation">教学模拟 · 固定样例</span><p class="demo-help">以下问答、关系和证据均为预写教学样例，非真实模型生成或检索结果。点击问题切换。</p><div class="question-list" id="questions" role="group" aria-label="固定示例问题"><button class="question" aria-pressed="true" data-question="0">差旅报销需要哪些材料？</button><button class="question" aria-pressed="false" data-question="1">能查到 2027 年补贴标准吗？</button></div><div class="answer-box" aria-live="polite" aria-atomic="true"><p class="answer-label">示例回答</p><p class="answer-text" id="answer">示例制度要求提交发票、行程单与审批记录。提交前，请核对三类材料是否齐全。[E1]</p></div><details class="evidence" id="evidence"><summary id="evidence-summary">查看示例证据 E1</summary><div class="evidence-body"><p id="evidence-text">[E1] 虚构《差旅制度》§3.2，示例块 travel-03：“报销申请应附发票、行程单及审批记录。”</p><p id="evidence-path">教学路径：文档 → 解析与切块 → keyword / literal / vector → RRF → 候选证据。</p><p><a id="lesson-link" href="https://github.com/xiaowang018/companybrain-learning/blob/main/materials/part-01/README.md">阅读第一讲原始资料索引 ↗</a></p></div></details></div></div>
+<noscript><p>启用 JavaScript 后可切换三条链路与示例问题。当前展示 Native RAG 的固定教学样例。GraphRAG 通过实体与关系组织证据，Nano Brain 通过页、块、链和审核事实维护知识。架构、学习路线和全部资料入口可直接阅读。</p></noscript>
+</section></div>
+<section class="architecture-section" id="architecture" aria-labelledby="architecture-title"><div class="wrap"><div class="section-head"><div><p class="section-kicker">SYSTEM MAP</p><h2 id="architecture-title">从单条链路，到完整平台。</h2></div><p>依据第四讲交付版整理的逻辑架构。沿请求向下追踪，再从引用回到知识来源。</p></div><div class="architecture"><div class="arch-context"><div><h3>一次问答，<br>一条可追踪的链。</h3><p>身份校验 → 可访问来源筛选 → 引擎路由 → 候选收集 → 统一精排 → 回答与引用</p></div><p class="tech">Next.js / Bun + Hono<br>LangChain.js / LangGraph<br>PostgreSQL / Neo4j</p></div><div class="arch-flow" aria-label="平台架构层次"><div class="arch-row"><strong>产品入口</strong><span>Web 工作台<small>场景工作区 · 全域问答 · 知识治理</small></span></div><div class="arch-row"><strong>统一 API</strong><span>身份认证 · 请求归一化 · 模块 HTTP 分发</span></div><div class="arch-row"><strong>Agent 运行时</strong><span>会话 / run · 工具 · SSE · 状态 / checkpoint</span></div><div class="arch-row engines"><strong>知识模块</strong><span>Native RAG · GraphRAG · Nano Brain<small>平台共享身份、契约与候选证据，各模块维护加工与召回</small></span></div><div class="arch-row"><strong>持久化</strong><span>PostgreSQL 六个业务库 · Neo4j · 文件卷<small>GraphRAG 结合 PostgreSQL 与 Neo4j 保存不同产物</small></span></div></div></div><p class="arch-note">当前页面用于静态学习展示。项目运行与交付验收的核查范围见<a href="https://github.com/xiaowang018/companybrain-learning/blob/main/docs/%E8%AF%BE%E7%A8%8B%E7%A0%94%E8%AF%BB%E6%8A%A5%E5%91%8A.md">课程研读报告</a>。</p></div></section>
+<div class="wrap"><section id="roadmap" aria-labelledby="roadmap-title"><div class="section-head"><div><p class="section-kicker">YOUR LEARNING PATH</p><h2 id="roadmap-title">每一周，都留下可复核的成果。</h2></div><p>正课建议每周 5 次，每次 90 分钟。展开周次查看目标与产物，再进入对应资料。</p></div><div class="roadmap"><aside class="preflight"><span class="week">PHASE 0 / 前置训练</span><h3>先搭好你的<br>工程脚手架。</h3><p>默认 2 周、10 次，约 15 小时。通过固定样本练习 Python、TypeScript、HTTP、SQL、容器与 Agent 状态。</p><p>已有经验可按通关检查跳过熟悉模块。前置训练时间独立于六周正课。</p><a href="https://github.com/xiaowang018/companybrain-learning/blob/main/prerequisites/README.md">进入第 0 阶段 →</a></aside><div class="schedule">
+<details open><summary><span class="week">WEEK 01</span><strong>架构地图与 Native RAG</strong></summary><div class="week-content"><p>追踪上传、document / job 状态、切块与三路召回，建立至少 10 条黄金查询。</p><p>本周产物 · 架构图、加工证据表、Hit@k / MRR 评测表。</p><a href="https://github.com/xiaowang018/companybrain-learning/blob/main/materials/part-01/README.md">第一讲资料 →</a></div></details>
+<details><summary><span class="week">WEEK 02</span><strong>GraphRAG 与关系证据</strong></summary><div class="week-content"><p>检查实体、关系和原文来源，比较 local、global、hybrid、mix 四模式。</p><p>本周产物 · 建图数据流、四模式对照、成本实验记录。</p><a href="https://github.com/xiaowang018/companybrain-learning/blob/main/materials/part-02/README.md">第二讲资料 →</a></div></details>
+<details><summary><span class="week">WEEK 03</span><strong>Nano Brain 与三引擎选型</strong></summary><div class="week-content"><p>掌握页、块、链、事实与审核流程，观察四路检索与条件邻域扩展。</p><p>本周产物 · 事实生命周期记录、治理实验、三引擎选型说明。</p><a href="https://github.com/xiaowang018/companybrain-learning/blob/main/materials/part-02/README.md">第二讲资料 →</a></div></details>
+<details><summary><span class="week">WEEK 04</span><strong>Agent 与统一检索</strong></summary><div class="week-content"><p>从 conversation / run 追踪工具、路由、候选与统一 rerank，检查引用。</p><p>本周产物 · 请求时序图、工具契约、完整检索 trace。</p><a href="https://github.com/xiaowang018/companybrain-learning/blob/main/materials/part-03/README.md">第三讲资料 →</a></div></details>
+<details><summary><span class="week">WEEK 05</span><strong>记忆、上下文与可靠性</strong></summary><div class="week-content"><p>对照原始历史、工作消息与摘要，验证 checkpoint、幂等、并发和撤权边界。</p><p>本周产物 · 状态快照、恢复记录、并发与权限实验表。</p><a href="https://github.com/xiaowang018/companybrain-learning/blob/main/materials/part-03/README.md">第三讲资料 →</a></div></details>
+<details><summary><span class="week">WEEK 06</span><strong>部署观察与权限验收</strong></summary><div class="week-content"><p>在自己的目标环境记录 Compose、持久化与恢复结果，使用真实团队身份检查访问矩阵。</p><p>本周产物 · 部署记录、权限矩阵、10—15 分钟最终演示。</p><a href="https://github.com/xiaowang018/companybrain-learning/blob/main/materials/part-04/README.md">第四讲资料 →</a></div></details>
+</div></div></section>
+<section class="wrap community" id="community" aria-labelledby="community-title">
+<div><p class="section-kicker">FREE AI LEARNING COMMUNITY</p><h2 id="community-title">和小旺一起，免费学 AI</h2>
+<p>学 RAG，不必先把每个框架读完。可以从一个小问题开始：同一条报销问题，为什么有人能看到两条证据，有人只看到一条？沿着查询、权限和排序一路查下去，你会发现哪些代码真的决定了答案。</p>
+<p>这是我整理这个免费 AI 学习社群的出发点：用项目串起基础知识，先做一个能解释的小实验，再把问题、日志和复盘带来交流。这页以企业知识中台为例，展示文档检索、图谱关系和可审核知识如何汇入 Agent。</p>
+<ol><li>先体验本页的固定问答，看看回答和证据如何对应。</li><li>从技术栈前置开始，按「预期 → 运行 → 复盘」练习。</li><li>用微信扫码添加「小旺」，备注 <strong>AI 学习</strong>，咨询社群加入方式。</li></ol>
+<small>社群交流免费；个人调用第三方模型可能产生费用。页面问答为教学模拟。</small></div>
+<figure><a href="assets/wechat-qr.png" aria-label="打开小旺的微信二维码原图"><img src="assets/wechat-qr.png" width="748" height="748" loading="lazy" alt="小旺的微信好友二维码，扫码后备注 AI 学习"></a><figcaption>微信扫一扫 · 添加小旺<br>备注「AI 学习」</figcaption></figure>
+</section><section class="resources" id="resources" aria-labelledby="resources-title"><div class="section-head"><div><p class="section-kicker">KEEP EXPLORING</p><h2 id="resources-title">从看懂，到亲手验证。</h2></div><p>保留问题、参数、日志与证据，让每一步学习都有迹可循。</p></div><div class="resource-grid"><a class="resource-card" href="https://github.com/xiaowang018/companybrain-learning/blob/main/docs/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%A1%88.md"><h3>六周完整方案</h3><p>D01–D30 任务、周度自测与通过条件，按基础和可用时间调整进度。</p></a><a class="resource-card" href="https://github.com/xiaowang018/companybrain-learning/blob/main/materials/README.md"><h3>四讲原始资料</h3><p>Notebook、配套 ZIP 与校验清单，从分讲索引选择资料。</p></a><a class="resource-card" href="https://github.com/xiaowang018/companybrain-learning/blob/main/docs/%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%E4%B8%8E%E9%AA%8C%E6%94%B6%E6%A8%A1%E6%9D%BF.md"><h3>学习记录与验收</h3><p>记录实验、评测、权限与恢复结果，积累自己的项目证据。</p></a></div><div class="closing"><div><h3>把知识连接起来，也把能力练出来。</h3><p>本展示页公开可访问。课程原件和配套 ZIP 不随站点发布；学习资料入口需要登录并拥有私有仓库的访问权限。</p></div><a class="btn" href="https://github.com/xiaowang018/companybrain-learning" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开 GitHub 学习仓库">进入 GitHub 仓库 ↗</a></div></section>
+<footer class="footer"><p>原创学习导览：小旺的免费 AI 学习社群 · 项目示意基于 FF-CompanyBrain 课程资料整理。课程相关文件归原作者所有，使用范围以原始资料授权为准。</p><a href="https://github.com/xiaowang018/companybrain-learning/blob/main/docs/%E8%BE%85%E5%8A%A9%E8%B5%84%E6%96%99%E4%B8%8E%E5%A4%8D%E7%8E%B0%E6%B3%A8%E6%84%8F.md">课程差异与复现注意 ↗</a></footer></div>
+</main>
+<script>
+'use strict';
+const engines = {
+  native: {
+    tag: 'DOCUMENT RETRIEVAL', title: '把文档变成可引用的片段',
+    description: '文档经过解析、切块与向量化。关键词、字面和向量三路召回通过 RRF 融合，兼顾精确编号与自然语言表达。',
+    steps: ['解析 / 切块', '三路召回', 'RRF 融合'],
+    fit: '制度原文、操作手册、产品编号。先建立文档检索基线，再用证据检查回答。',
+    lesson: 'https://github.com/xiaowang018/companybrain-learning/blob/main/materials/part-01/README.md', lessonText: '阅读第一讲原始资料索引 ↗',
+    examples: [
+      { question: '差旅报销需要哪些材料？', answer: '示例制度要求提交发票、行程单与审批记录。提交前，请核对三类材料是否齐全。[E1]', summary: '查看示例证据 E1', evidence: '[E1] 虚构《差旅制度》§3.2，示例块 travel-03：“报销申请应附发票、行程单及审批记录。”', path: '教学路径：文档 → 解析与切块 → keyword / literal / vector → RRF → 候选证据。' },
+      { question: '能查到 2027 年补贴标准吗？', answer: '当前固定样例未包含 2027 年补贴标准，证据不足。请补充对应年度的制度文本，再核对适用范围。', summary: '查看证据不足的说明', evidence: '此固定样例仅预设一段报销材料说明，未提供年度补贴金额。没有可引用的金额依据。', path: '教学观察：遇到证据空缺时，明确缺少什么，并请求补充来源。' }
+    ]
+  },
+  graph: {
+    tag: 'ENTITY & RELATION', title: '沿关系找到问题的上下文',
+    description: '基于 LightRAG，将文档加工成原文块、实体与关系。local、global、hybrid、mix 从不同入口组织图证据，mix 还增加原文块召回。',
+    steps: ['抽取实体 / 关系', '图与向量存储', '四模式检索'],
+    fit: '项目协作、对象关联与关系密集的资料。核对每条关系的方向，并回到原文检查依据。',
+    lesson: 'https://github.com/xiaowang018/companybrain-learning/blob/main/materials/part-02/README.md', lessonText: '阅读第二讲原始资料索引 ↗',
+    examples: [
+      { question: '星河项目由谁协作交付？', answer: '在虚构样例中，星河项目由产品组定义需求、研发组实现，运维组负责交付检查。三条关系共同描述协作路径。[E2]', summary: '查看示例关系与原文 E2', evidence: '[E2] 虚构《星河项目协作说明》：“产品组定义星河需求，研发组负责实现，运维组完成交付检查。”示例关系为 产品组 → 定义需求 → 星河项目，研发组 → 实现 → 星河项目，运维组 → 交付检查 → 星河项目。', path: '教学路径：原文块 → 实体与关系 → 图证据 + 原文召回（mix）→ 候选证据。' },
+      { question: '研发完成后还要谁检查？', answer: '根据虚构项目协作说明，研发完成实现后，由运维组执行交付检查。[E2] 这一结论仅覆盖当前教学样例。', summary: '查看示例关系与原文 E2', evidence: '[E2] 虚构协作记录：“星河项目由研发组完成实现，交由运维组进行交付检查。”关系应保留“实现”和“交付检查”的职责差异。', path: '教学观察：图关系帮助连接对象，原文用于核对职责与表述，抽取遗漏会影响结果。' }
+    ]
+  },
+  nano: {
+    tag: 'GOVERNED KNOWLEDGE', title: '让知识在维护中持续可用',
+    description: '以页、块、链、事实组织知识。事实经过提交与人工审核，Dream 承担后台整理与关联；chunk / fact 的关键词与向量组成四路召回。',
+    steps: ['页 / 块 / 链 / 事实', '提交与审核', '四路召回'],
+    fit: '经常更新的制度、人工维护的操作知识与审核事实。关注更新、审批及条件邻域扩展的实际行为。',
+    lesson: 'https://github.com/xiaowang018/companybrain-learning/blob/main/materials/part-02/README.md', lessonText: '阅读第二讲原始资料索引 ↗',
+    examples: [
+      { question: '设备借用最长多久？', answer: '虚构样例中，已审核事实记录设备借用期限为 7 天。到期前应按流程归还或续借。[E3]', summary: '查看示例审核事实 E3', evidence: '[E3] 虚构知识页 equipment-loan，事实 F-07：“设备单次借用期限为 7 天。”教学样例状态为已审核，关联《设备借用流程》示例页。', path: '教学路径：知识页 → 块与事实 → 人工审核 → chunk / fact × keyword / vector → 候选证据。' },
+      { question: '待审的 14 天规则能引用吗？', answer: '该固定样例把“14 天”设为待审提案，当前可用依据仍为已审核的 7 天规则。[E3] 应先完成规则审核，再核对检索可见性。', summary: '查看示例事实状态 E3 / E4', evidence: '[E3] F-07：“期限 7 天”，已审核。[E4] F-14：“期限调整为 14 天”，待审。两个虚构状态用于说明审批与可用知识的关系。', path: '教学观察：审核状态、版本与来源应同时核查。真实行为需要在课程项目中通过实验验证。' }
+    ]
+  }
+};
+const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+const panel = document.getElementById('engine-panel');
+const questions = document.getElementById('questions');
+let currentEngine = 'native';
+function showQuestion(index) {
+  const example = engines[currentEngine].examples[index];
+  document.getElementById('answer').textContent = example.answer;
+  document.getElementById('evidence-summary').textContent = example.summary;
+  document.getElementById('evidence-text').textContent = example.evidence;
+  document.getElementById('evidence-path').textContent = example.path;
+  document.getElementById('evidence').open = false;
+  questions.querySelectorAll('button').forEach((button, position) => {
+    button.setAttribute('aria-pressed', String(position === index));
+  });
+}
+function selectEngine(key) {
+  currentEngine = key;
+  const engine = engines[key];
+  tabs.forEach(tab => {
+    const selected = tab.dataset.engine === key;
+    tab.setAttribute('aria-selected', String(selected));
+    tab.tabIndex = selected ? 0 : -1;
+  });
+  panel.setAttribute('aria-labelledby', 'tab-' + key);
+  document.getElementById('engine-tag').textContent = engine.tag;
+  document.getElementById('engine-title').textContent = engine.title;
+  document.getElementById('engine-description').textContent = engine.description;
+  document.getElementById('engine-fit').textContent = engine.fit;
+  const pipeline = document.getElementById('pipeline');
+  pipeline.replaceChildren(...engine.steps.map(step => {
+    const item = document.createElement('span');
+    item.textContent = step;
+    return item;
+  }));
+  questions.replaceChildren(...engine.examples.map((example, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'question';
+    button.dataset.question = String(index);
+    button.textContent = example.question;
+    return button;
+  }));
+  const lessonLink = document.getElementById('lesson-link');
+  lessonLink.href = engine.lesson;
+  lessonLink.textContent = engine.lessonText;
+  showQuestion(0);
+}
+tabs.forEach((tab, index) => {
+  tab.addEventListener('click', () => selectEngine(tab.dataset.engine));
+  tab.addEventListener('keydown', event => {
+    let targetIndex;
+    if (event.key === 'ArrowRight') targetIndex = (index + 1) % tabs.length;
+    if (event.key === 'ArrowLeft') targetIndex = (index + tabs.length - 1) % tabs.length;
+    if (event.key === 'Home') targetIndex = 0;
+    if (event.key === 'End') targetIndex = tabs.length - 1;
+    if (targetIndex === undefined) return;
+    event.preventDefault();
+    selectEngine(tabs[targetIndex].dataset.engine);
+    tabs[targetIndex].focus();
+  });
+});
+questions.addEventListener('click', event => {
+  const button = event.target.closest('button[data-question]');
+  if (button) showQuestion(Number(button.dataset.question));
+});
+</script>
+</body>
+</html>
