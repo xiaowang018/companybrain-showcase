@@ -33,6 +33,7 @@
 @media print{.topbar{position:static}nav,.actions,.question-list{display:none}.hero,.engine-panel,.architecture,.roadmap{display:block}.knowledge-map,.arch-context,.closing{background:white;color:var(--ink);border:1px solid var(--line)}section{padding:25px 0}.wrap{width:100%}.engine-copy{border:0}.schedule details .week-content{display:block}.resource-grid{grid-template-columns:repeat(3,1fr)}.footer{font-size:10px}}
 
 .community{display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,270px);gap:32px;align-items:center;padding:clamp(24px,5vw,56px);border-radius:24px;background:#eaf0df;border:1px solid var(--line);margin-bottom:40px}.community p{margin:14px 0;color:var(--ink)}.community ol{padding-inline-start:22px;margin:16px 0}.community figure{margin:0;text-align:center}.community img{display:block;width:100%;max-width:260px;height:auto;margin:auto;background:white;border-radius:14px}.community figcaption{margin-top:10px;font-size:13px}.community small{display:block;margin-top:12px;color:var(--muted)}nav{flex-wrap:wrap}@media(max-width:620px){.community{grid-template-columns:1fr}.community figure{justify-self:center;width:min(100%,240px)}}
+.topics{padding:32px 0 48px}.topics .resource-grid{margin-top:24px}.topics .resource-card p{margin-top:8px}.topics .resource-card h3{font-size:18px}.topics .resource-card a{display:inline-block;margin-top:10px;color:var(--teal)}
 </style>
 </head>
 <body>
@@ -60,6 +61,18 @@
 <details><summary><span class="week">WEEK 05</span><strong>记忆、上下文与可靠性</strong></summary><div class="week-content"><p>对照原始历史、工作消息与摘要，验证 checkpoint、幂等、并发和撤权边界。</p><p>本周产物 · 状态快照、恢复记录、并发与权限实验表。</p><a href="https://github.com/xiaowang018/companybrain-learning/blob/main/materials/part-03/README.md">第三讲资料 →</a></div></details>
 <details><summary><span class="week">WEEK 06</span><strong>部署观察与权限验收</strong></summary><div class="week-content"><p>在自己的目标环境记录 Compose、持久化与恢复结果，使用真实团队身份检查访问矩阵。</p><p>本周产物 · 部署记录、权限矩阵、10—15 分钟最终演示。</p><a href="https://github.com/xiaowang018/companybrain-learning/blob/main/materials/part-04/README.md">第四讲资料 →</a></div></details>
 </div></div></section>
+<section class="wrap topics" id="ai-topics" aria-labelledby="topics-title">
+<p class="section-kicker">AI LEARNING TOPICS</p>
+<h2 id="topics-title">AI 学习主题：从大模型入门到项目实战</h2>
+<div class="resource-grid">
+<article class="resource-card"><h3>零基础学 AI · Python 入门</h3><p>先用 Python、Jupyter、FastAPI 跑通 HTTP 请求，再理解大模型应用里的提示词（Prompt）、Embedding 和模型 API 分别做什么。</p><a href="#roadmap">查看技术栈前置训练 →</a></article>
+<article class="resource-card"><h3>RAG 教程 · 企业知识库问答</h3><p>围绕文档切块、向量数据库 pgvector、混合检索、RRF 和 Rerank，学习怎么找证据、做召回评测，以及证据不足时怎么回答。</p><a href="#engines">体验 RAG 问答和原文引用 →</a></article>
+<article class="resource-card"><h3>GraphRAG · 知识图谱</h3><p>对比普通文档检索与图谱检索，用 LightRAG、Neo4j 和 Cypher 理解实体、关系和两跳查询，再看 Nano Brain 的事实审核。</p><a href="#engines">对比三条检索链路 →</a></article>
+<article class="resource-card"><h3>AI Agent 开发 · LangChain 与 LangGraph</h3><p>从工具调用、对话记忆和 checkpoint 入手，理解智能体怎样使用企业知识库，如何区分会话状态、SSE 流式响应和 MCP 工具协议。</p><a href="#roadmap">查看 Agent 与会话练习 →</a></article>
+<article class="resource-card"><h3>大模型应用开发 · Docker 部署</h3><p>沿 Next.js、TypeScript、Bun/Hono 到 Python 服务追踪请求，练习 Docker Compose、PostgreSQL 持久化和团队权限验收。</p><a href="#architecture">查看企业级 AI 项目架构 →</a></article>
+<article class="resource-card"><h3>免费 AI 学习社群 · 项目交流</h3><p>适合想从零开始学 AI，或想把 AI 知识库和 Agent 做成个人项目的人。可以先体验本站的免费演示，再扫码交流学习路线和实验问题。</p><a href="#community">扫码联系小旺 →</a></article>
+</div>
+</section>
 <section class="wrap community" id="community" aria-labelledby="community-title">
 <div><p class="section-kicker">FREE AI LEARNING COMMUNITY</p><h2 id="community-title">和小旺一起，免费学 AI</h2>
 <p>学 RAG，不必先把每个框架读完。可以从一个小问题开始：同一条报销问题，为什么有人能看到两条证据，有人只看到一条？沿着查询、权限和排序一路查下去，你会发现哪些代码真的决定了答案。</p>
